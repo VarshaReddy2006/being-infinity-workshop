@@ -1,3 +1,6 @@
+body{
+    margin:0;
+}
 .card
 {
     border-style: solid;
@@ -20,6 +23,26 @@
 
 }
 .card button:hover{
-    curser:pointer;
+    cursor:pointer;
     background-color:burlywood;
+}
+.heading
+{
+    border-style:solid;
+    border: 100%;
+    border-color:black;
+    padding:10px;
+    background-color:burlywood;
+    border-width:2px;
+    margin-bottom:25px;
+}
+.heading a{
+    color:black;
+    text-align: center;
+    text-decoration: solid;
+    padding:10px;
+}
+.heading a:hover{
+     cursor:pointer;
+     background-color:white;
 }
